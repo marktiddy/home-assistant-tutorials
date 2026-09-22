@@ -12,6 +12,7 @@ A collection of notes, examples, and configuration files to accompany videos fro
 | [Camera Thumbnail Notifications in Home Assistant](https://github.com/marktiddy/home-assistant-tutorials/blob/main/camera-thumbnail-notifications-in-home-assistant.md)      | Send Home Assistant mobile notifications with camera thumbnails to your phone and Apple Watch. |
 | [SwitchBot EInk Display/Weather Station Family Calendar](https://github.com/marktiddy/home-assistant-tutorials/blob/main/switchbot-weather-station-merge-calendars.md)       | Send Home Assistant mobile notifications with camera thumbnails to your phone and Apple Watch. |
 | [SwitchBot EInk Display/Weather Station Custom Screens API](https://github.com/marktiddy/home-assistant-tutorials/blob/main/switchbot-weather-station-custom-screens-api.md) | Send Home Assistant mobile notifications with camera thumbnails to your phone and Apple Watch. |
+| [The Ultimate Smart Home Heating Setup](https://github.com/marktiddy/home-assistant-tutorials/blob/main/ultimate-smart-home-heating-setup.md)                                | Fully automated heating with per-room schedules, geofencing, external TRV sensors, and automatic summer/winter switching. |
 
 ## About
 
